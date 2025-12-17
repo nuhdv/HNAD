@@ -1,4 +1,4 @@
-# MDAD
+# HNAD
 
 Source code of Modeling Heterogeneous Normality in Time Series Anomaly Detection
 
@@ -17,4 +17,5 @@ Troch == 1.10.0+cu113
 pandas == 1.3.3
 scikit-learn == 0.24.2
 numpy == 1.20.1
+
 ```
