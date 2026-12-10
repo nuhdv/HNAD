@@ -4,7 +4,7 @@ Source code of Modeling Heterogeneous Normality in Time Series Anomaly Detection
 
 ## Usage
 
-1. Install dependencies in `environment.yml` using conda.
+1. Install dependencies in `environment.yaml` using conda.
 2. run main.py for sample usage.
 3. Data set: You can find the sample input data set in the "datasets" folder. Due to the file size limit, we upload the representative subsets of TSB-AD-U and TSB-AD-M, respectively.
 
