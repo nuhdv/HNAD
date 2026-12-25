@@ -19,3 +19,20 @@ scikit-learn == 0.24.2
 numpy == 1.20.1
 
 ```
+
+## Citation
+
+If you find this repository useful, please cite our paper:
+
+```
+@article{zhou2026modeling,
+  title={Modeling heterogeneous normality in time series anomaly detection},
+  author={Zhou, Xiaohui and Wang, Yijie and Xu, Hongzuo and Li, Yizhou},
+  journal={Information Processing \& Management},
+  volume={63},
+  number={5},
+  pages={104644},
+  year={2026},
+  publisher={Elsevier}
+}
+```
