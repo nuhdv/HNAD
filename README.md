@@ -1,6 +1,6 @@
 # HNAD
 
-Source code of Modeling Heterogeneous Normality in Time Series Anomaly Detection
+Official implementation of the paper **"Modeling Heterogeneous Normality in Time Series Anomaly Detection"** published in *Information Processing & Management*. (see [Modeling heterogeneous normality in time series anomaly detection - ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0306457326000361))
 
 ## Usage
 
